@@ -10,10 +10,12 @@ Criar um banco
 `use nomedobanco`
 fazendo isso irá criar um banco caso não tenha, se já tiver irá entrar nele.
 
-Criar uma Collection (tabela)
+Criar uma Collection (tabela):
+`db.createCollection("nome_tabela")`
 -Assim que inseri um dado a uma collection ela já é criada.
--Renomear tabela ex:
+
 `db.ddd.renameCollection("vendas")`
+-Para renomear uma tabela.
 
 Exportar banco de dados:
 `mongoexport --db test --collection traffic --out traffic.json`
