@@ -24,8 +24,10 @@ Importar o banco de dados:
 **Inserir Dados:**
 
 1° Modo básico 
+
 `db.nomedacollection.insert({nome:”José”,idade: 33})` 
- *Para inserir os dados no Mongo não é preciso definir quantos campos terá a tabela(collection) nem os tipos dos campos nem o tamanho de cada campo.
+ 
+Para inserir os dados no Mongo não é preciso definir quantos campos terá a tabela(collection) nem os tipos dos campos nem o tamanho de cada campo.
 
 2° modo para inserir através de variaveis
 1. Criar a variável: `var json = {name: "Ednilson"};`
