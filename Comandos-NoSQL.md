@@ -45,6 +45,8 @@ tem inúmeras maneiras de usar o FIND e eu não vi quase nada ainda (use .pretty
 
 **Remove(Delete)**
 
+`db.mycol.remove()`
+irá remover todos os documentos da coleção
 `db.nomedacollection.remove({nome:”José”})`
 irá remover todos “José” da collection
 `db.nomedacollection.remove({nome:”José”}, {justOne:true})`
