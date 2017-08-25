@@ -1,9 +1,11 @@
 # Comandos para o MongoDB NoSQL
 
+### ATENÇÃO !!! Pagina sobe atualizações.
+
 **Create:**
 
 Criar um banco
-Use nomedobanco
+`use nomedobanco`
 fazendo isso irá criar um banco caso não tenha, se já tiver irá entrar nele.
 
 Criar uma Collection (tabela)
@@ -34,12 +36,12 @@ Importar o banco de dados:
 
 Também pode usar o SAVE caso já tenha uma variavel ou array criado `db.colecao.save(array)` 
 
-**Pesquisar Dados:**
+**Pesquisar:**
 
 `db.nomedacollection.find()`
 tem inúmeras maneiras de usar o FIND e eu não vi quase nada ainda (use .pretty na frente pra alinhar os resultados )
 
-**Remove(delete)**
+**Remove(Delete)**
 
 `db.nomedacollection.remove({nome:”José”})`
 irá remover todos “José” da collection
