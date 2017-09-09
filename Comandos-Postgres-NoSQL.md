@@ -2,13 +2,13 @@
 
 ### **Atenção !!! Pagina em constante modificação.**
 
-Para entrar no Postgres (comando para o terminal).
+Para entrar no Postgres.
 `sudo su –l postgres`
 
-Para criar um banco (comando para o terminal).
+Para criar um banco.
 `createdb nomedobanco`
 
-Para acessar o banco (comando para o terminal).
+Para acessar o banco.
 `psql nomedobanco`
 
 Para criar uma tabela no formato json/jsonb.
