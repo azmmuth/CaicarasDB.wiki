@@ -28,3 +28,9 @@ Para pesquisar por um dado especifico.
 
 Para exibir todos os dados do banco.
 `SELECT * FROM nomedobanco `
+
+Para inserir colunas (sql ou json/jsonb).
+`alter table dados add column nome_coluna formato_coluna;`
+
+Para deletar colunas.
+`alter table nome_tabela drop column nome_coluna;`
