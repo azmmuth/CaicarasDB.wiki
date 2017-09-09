@@ -1,6 +1,6 @@
 # Comandos NoSQL usando Postgres 
 
-### **Atenção !!! Pagina em constante modificação.**
+### ATENÇÃO !!! Pagina em constante modificação.
 
 Para entrar no Postgres (O parâmetro " -l " torna o shell um shell de login).
 `sudo su –l postgres`
