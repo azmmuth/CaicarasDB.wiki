@@ -1,6 +1,6 @@
 # Comandos para o MongoDB NoSQL
 
-### ATENÇÃO !!! Pagina sobe atualizações.
+### ATENÇÃO !!! Pagina em constante modificação.
 
 [Fonte dos comandos aqui.](https://www.tutorialspoint.com/mongodb/index.htm)
 
